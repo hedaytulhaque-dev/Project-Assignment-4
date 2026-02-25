@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f7f9fc;
+    padding: 25px;
+    color: #2c3e50;
+}
+
+.main-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.stat-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #3498db;
+}
+
+.green-text h2 {
+    color: #27ae60;
+}
+
+.red-text h2 {
+    color: #e74c3c;
+}
+
+.jobs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.tab-menu {
+    margin-bottom: 25px;
+}
+
+.tab-btn {
+    padding: 10px 22px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+.tab-btn.active {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.job-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    position: relative;
+    border-left: 6px solid #3498db;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-interview {
+    border-left-color: #27ae60 !important;
+}
+
+.card-rejected {
+    border-left-color: #e74c3c !important;
+}
+
+.job-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.job-info {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #eef7ff;
+    color: #2980b9;
+    font-weight: bold;
+    font-size: 11px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.delete-icon {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    color: #bdc3c7;
+    font-size: 18px;
+    transition: all 0.2s ease;
+}
+
+.delete-icon:hover {
+    color: #e74c3c;
+    transform: scale(1.2);
+}
+
+.btn-group button {
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    background: white;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+.int-btn {
+    border: 2px solid #27ae60;
+    color: #27ae60;
+}
+
+.int-btn:hover,
+.int-btn.active {
+    background: #27ae60;
+    color: white;
+}
+
+.rej-btn {
+    border: 2px solid #e74c3c;
+    color: #e74c3c;
+}
+
+.rej-btn:hover,
+.rej-btn.active {
+    background: #e74c3c;
+    color: white;
+}
+
+.empty-view {
+    text-align: center;
+    padding: 60px;
+    background: white;
+    border-radius: 10px;
+}
+
+.empty-view img {
+    width: 85px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .stats-row {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-group button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
